@@ -4,7 +4,7 @@ Your group access is enabled. Open [GROUP_CREDENTIALS.json](GROUP_CREDENTIALS.js
 in this private repository for your group's URL and token. Use only your group's token.
 
 - **Team ID:** `mena-group-07`
-- **Prediction URL (`QAML_PREDICT_URL`):** https://constitutes-sail-accessibility-technique.trycloudflare.com/qaml
+- **Prediction URL (`QAML_PREDICT_URL`):** https://conservative-podcast-bones-trailers.trycloudflare.com/qaml
 - **Token (`QAML_QUERY_TOKEN`):** copy its value from `GROUP_CREDENTIALS.json`
   without the surrounding quotation marks.
 
