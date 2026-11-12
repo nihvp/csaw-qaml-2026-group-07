@@ -3,7 +3,7 @@
 **Current service URL:** `https://predict.qamlctf.fyi/qaml`
 
 Use this as `QAML_PREDICT_URL`. Prediction requests require an enabled group token.
-If this temporary address changes, the replacement will be published here.
+This is the stable challenge hostname; keep your existing group token.
 
 Every group can participate. Your group receives privately:
 
@@ -83,7 +83,7 @@ preserving your group's usage.
 
 Access uses the organizer's online computer through a free Cloudflare tunnel.
 You do not need an ngrok account or a paid service. Use the current issued
-`QAML_PREDICT_URL`; the tunnel address may change after a restart. If organizers
+`QAML_PREDICT_URL`; the named hostname stays the same across tunnel restarts. If organizers
 announce a replacement URL, update that variable. Your group token and usage
 remain the same. A temporary outage does not reset an allowance.
 
