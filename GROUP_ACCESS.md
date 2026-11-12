@@ -4,7 +4,7 @@ Your group access is enabled. Open [GROUP_CREDENTIALS.json](GROUP_CREDENTIALS.js
 in this private repository for your group's URL and token. Use only your group's token.
 
 - **Team ID:** `mena-group-07`
-- **Prediction URL (`QAML_PREDICT_URL`):** https://conservative-podcast-bones-trailers.trycloudflare.com/qaml
+- **Prediction URL (`QAML_PREDICT_URL`):** https://predict.qamlctf.fyi/qaml
 - **Token (`QAML_QUERY_TOKEN`):** copy its value from `GROUP_CREDENTIALS.json`
   without the surrounding quotation marks.
 
@@ -38,3 +38,14 @@ SHA and the submission metadata path. Keep organizer `walid-mk` able to access
 the repository. See [submission instructions](docs/submissions.md).
 
 **Cutoff: Friday, 13 November 2026, 6:00 PM GST (MENA).**
+
+## Stable endpoint client update
+
+Pull the latest changes in this repository and restart your notebook kernel to
+load the updated `client/prediction.py`. Use `https://predict.qamlctf.fyi/qaml`
+and keep your existing token. Resume from saved progress without repeating
+completed runs; restarting a kernel does not reset query usage.
+
+For custom HTTP requests, including policy checks, send
+`User-Agent: CSAW-QAML-Student/1.0`. The provided client sets it automatically.
+Python’s default user agent may receive Cloudflare HTTP 403/error 1010.
