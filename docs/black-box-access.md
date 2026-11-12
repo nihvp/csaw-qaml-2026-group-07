@@ -1,6 +1,6 @@
 # Black-box access: one token for your group
 
-**Current service URL:** `https://constitutes-sail-accessibility-technique.trycloudflare.com/qaml`
+**Current service URL:** `https://predict.qamlctf.fyi/qaml`
 
 Use this as `QAML_PREDICT_URL`. Prediction requests require an enabled group token.
 If this temporary address changes, the replacement will be published here.
@@ -93,3 +93,7 @@ spending a model query. Prediction responses also include `policy` and
 requires valid image shape, IDs and pixels in [0,1]. With an explicitly disabled
 query limit, `queries` still increases and `budget` is `null` (unlimited), rather
 than zero. Ask organizers privately about a limit adjustment; do not bypass it.
+
+## Stable hostname update
+
+Use `https://predict.qamlctf.fyi/qaml` with your existing group token. The named hostname stays the same across tunnel restarts. Pull the updated `client/prediction.py` and restart your notebook kernel before resuming saved progress. Do not repeat completed attacks. For custom HTTP requests, including policy checks, send `User-Agent: CSAW-QAML-Student/1.0`; the default Python user agent may receive HTTP 403/error 1010. Tokens and query usage are unchanged.
