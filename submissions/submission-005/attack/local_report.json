@@ -1,0 +1,40 @@
+{
+  "family": "qcnn",
+  "objective": "targeted",
+  "steps": 200,
+  "restarts": 5,
+  "seed": 2026,
+  "images": 37,
+  "runs": {
+    "0": {
+      "success": 6,
+      "of": 37,
+      "max_change": 0.03137254901960787,
+      "seconds": 113.8
+    },
+    "1": {
+      "success": 3,
+      "of": 37,
+      "max_change": 0.03137254901960787,
+      "seconds": 78.4
+    },
+    "2": {
+      "success": 3,
+      "of": 37,
+      "max_change": 0.03137254901960787,
+      "seconds": 78.6
+    },
+    "3": {
+      "success": 4,
+      "of": 37,
+      "max_change": 0.03137254901960787,
+      "seconds": 78.8
+    },
+    "4": {
+      "success": 5,
+      "of": 37,
+      "max_change": 0.03137254901960787,
+      "seconds": 121.8
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "challenge": "qaml",
+  "team_id": "mena-group-07",
+  "region": "mena",
+  "submission_id": "submission-004",
+  "family": "qcnn",
+  "scenario": "attack",
+  "access": "whitebox",
+  "objective": "untargeted",
+  "recipe": null,
+  "attack_files": [
+    "submissions/submission-004/attack/run-0.npz",
+    "submissions/submission-004/attack/run-1.npz",
+    "submissions/submission-004/attack/run-2.npz",
+    "submissions/submission-004/attack/run-3.npz",
+    "submissions/submission-004/attack/run-4.npz"
+  ],
+  "writeup": "submissions/submission-004/writeup.md",
+  "ai_assistance_disclosed": true
+}

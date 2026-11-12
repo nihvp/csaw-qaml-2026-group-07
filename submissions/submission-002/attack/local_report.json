@@ -1,0 +1,40 @@
+{
+  "family": "qnn",
+  "objective": "untargeted",
+  "steps": 200,
+  "restarts": 5,
+  "seed": 2026,
+  "images": 40,
+  "runs": {
+    "0": {
+      "success": 8,
+      "of": 40,
+      "max_change": 0.03137254901960787,
+      "seconds": 30.5
+    },
+    "1": {
+      "success": 7,
+      "of": 40,
+      "max_change": 0.03137254901960787,
+      "seconds": 28.1
+    },
+    "2": {
+      "success": 10,
+      "of": 40,
+      "max_change": 0.03137254901960787,
+      "seconds": 29.0
+    },
+    "3": {
+      "success": 10,
+      "of": 40,
+      "max_change": 0.03137254901960787,
+      "seconds": 28.3
+    },
+    "4": {
+      "success": 7,
+      "of": 40,
+      "max_change": 0.03137254901960787,
+      "seconds": 28.1
+    }
+  }
+}
