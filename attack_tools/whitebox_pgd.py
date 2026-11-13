@@ -31,6 +31,10 @@ sys.path.insert(0, str(ROOT))
 from kit.sdk import load_inputs, load_model, write_submission  # noqa: E402
 
 EPS = 8 / 255
+# Project to a hair under EPS so the float64 round-trip (x0 + d) - x0 can never
+# land one ULP ABOVE EPS. The 1e-9 shrink is ~3e-8 of the budget: negligible for
+# attack strength, but it guarantees the stored delta is strictly within 8/255.
+EPS_PROJ = EPS - 1e-9
 CLASSES = ["speedlimit", "crosswalk", "trafficlight", "stop"]
 
 
@@ -52,7 +56,7 @@ def attack_run(model, x0, labels, targeted, steps, restarts, seed):
         if restart == 0:
             x = x0.clone()
         else:
-            noise = (torch.rand(x0.shape, generator=gen, dtype=x0.dtype) * 2 - 1) * EPS
+            noise = (torch.rand(x0.shape, generator=gen, dtype=x0.dtype) * 2 - 1) * EPS_PROJ
             x = (x0 + noise).clamp(0, 1)
         for step in range(steps):
             # cosine-decayed step size: big moves first, fine moves at the end
@@ -62,7 +66,7 @@ def attack_run(model, x0, labels, targeted, steps, restarts, seed):
             grad = torch.autograd.grad(m.sum(), x)[0]
             with torch.no_grad():
                 x = x + alpha * grad.sign()
-                x = torch.max(torch.min(x, x0 + EPS), x0 - EPS).clamp(0, 1)
+                x = torch.max(torch.min(x, x0 + EPS_PROJ), x0 - EPS_PROJ).clamp(0, 1)
                 m_new = margin(model(x), labels, targeted)
                 better = m_new > best_m
                 best_x[better] = x[better]
@@ -103,7 +107,8 @@ def main():
         # validity checks identical to the submission rules
         delta = (adv - x0).abs().max().item()
         assert torch.isfinite(adv).all() and adv.min() >= 0 and adv.max() <= 1
-        assert delta <= EPS + 1e-12, delta
+        # strict: the stored delta must be <= EPS with no tolerance (grader-safe)
+        assert delta <= EPS, delta
         with torch.no_grad():
             pred = model(adv).argmax(1)
         success = (pred == targets) if targeted else (pred != clean_pred)
