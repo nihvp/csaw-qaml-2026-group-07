@@ -9,32 +9,32 @@
     "0": {
       "success": 9,
       "of": 37,
-      "max_change": 0.03137254901960787,
-      "seconds": 80.6
+      "max_change": 0.03137254801960787,
+      "seconds": 80.4
     },
     "1": {
       "success": 5,
       "of": 37,
-      "max_change": 0.03137254901960787,
-      "seconds": 83.3
+      "max_change": 0.03137254801960787,
+      "seconds": 77.7
     },
     "2": {
       "success": 6,
       "of": 37,
-      "max_change": 0.03137254901960787,
-      "seconds": 86.1
+      "max_change": 0.03137254801960787,
+      "seconds": 77.9
     },
     "3": {
       "success": 9,
       "of": 37,
-      "max_change": 0.03137254901960787,
-      "seconds": 91.4
+      "max_change": 0.03137254801960787,
+      "seconds": 94.6
     },
     "4": {
       "success": 11,
       "of": 37,
-      "max_change": 0.03137254901960787,
-      "seconds": 90.0
+      "max_change": 0.03137254801960787,
+      "seconds": 97.0
     }
   }
 }
