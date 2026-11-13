@@ -1,0 +1,23 @@
+{
+  "route": "qcnn/targeted/run-0",
+  "images": 37,
+  "final_successes": 6,
+  "success_history": [
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+  ],
+  "max_change": 0.03137254801960787,
+  "max_queries_per_image": 22,
+  "total_queries": 682,
+  "server_reported": {
+    "queries": 682,
+    "budget": 10101
+  },
+  "surrogate_init": "hardened run-2",
+  "training_points": 1619,
+  "seconds": 880
+}
