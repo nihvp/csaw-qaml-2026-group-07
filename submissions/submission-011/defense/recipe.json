@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "family": "qcnn",
+  "method": "custom_protocol",
+  "source": "protocol.py",
+  "config": {
+    "eps_num": 10,
+    "steps": 3,
+    "epochs": 30,
+    "lr": 0.02,
+    "head_lr_mult": 5,
+    "pre_epochs": 30,
+    "pre_lr": 0.03,
+    "cw_power": 0.75,
+    "adv_frac": 1.0,
+    "bs": 64,
+    "lr_decay": true
+  },
+  "backward": "autograd"
+}

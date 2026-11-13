@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "challenge": "qaml",
+  "team_id": "mena-group-07",
+  "region": "mena",
+  "submission_id": "submission-011",
+  "family": "qcnn",
+  "scenario": "defense",
+  "access": "whitebox",
+  "objective": null,
+  "recipe": "submissions/submission-011/defense/recipe.json",
+  "attack_files": [],
+  "writeup": "submissions/submission-011/writeup.md",
+  "ai_assistance_disclosed": true
+}
